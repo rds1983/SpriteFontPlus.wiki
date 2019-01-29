@@ -1,1 +1,1 @@
-Welcome to the SpriteFontPlus wiki!
+<video src="videos/SFF.mp4" controls preload></video>
